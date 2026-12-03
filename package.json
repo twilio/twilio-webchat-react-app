@@ -42,7 +42,7 @@
     "@types/react-dom": "^17.0.9",
     "@typescript-eslint/eslint-plugin": "^5.3.1",
     "@typescript-eslint/parser": "^5.4.0",
-    "axios": "^0.24.0",
+    "axios": "^0.35.0",
     "cors": "^2.8.5",
     "cypress": "^9.3.1",
     "cypress-file-upload": "^5.0.8",
@@ -52,9 +52,9 @@
     "eslint-config-twilio-react": "^1.35.1",
     "eslint-config-twilio-ts": "^1.35.1",
     "eslint-plugin-prettier": "^4.0.0",
-    "express": "4.17.2",
+    "express": "4.22.3",
     "fetch-mock-jest": "^1.5.1",
-    "jsonwebtoken": "^8.5.1",
+    "jsonwebtoken": "^9.0.2",
     "node-fetch": "^2.6.6",
     "nodemon": "^2.0.15",
     "prettier": "^2.4.1",
@@ -89,5 +89,8 @@
   },
   "engines": {
     "node": ">=14"
+  },
+  "resolutions": {
+    "node-releases": "2.0.44"
   }
 }
